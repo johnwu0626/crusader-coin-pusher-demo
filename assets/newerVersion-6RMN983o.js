@@ -1,0 +1,1 @@
+import{C as e}from"./accountDeletionRecovery-CtB5i92V.js";var t=e({newerVersionSeen:()=>i,noteNewerVersion:()=>a,subscribeNewerVersion:()=>o}),n=!1,r=new Set,i=()=>n;function a(){if(!n){n=!0;for(let e of r)e()}}function o(e){return r.add(e),()=>{r.delete(e)}}export{o as i,t as n,a as r,i as t};

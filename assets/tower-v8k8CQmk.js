@@ -1,0 +1,1 @@
+import{b as e}from"./accountDeletionRecovery-CtB5i92V.js";import{t}from"./gameHost-CPdhCNYj.js";import{t as n}from"./App-DVxnv4sY.js";var r=e(),i=document.getElementById(`root`);if(!i)throw Error(`#root element not found`);var a=(0,r.createRoot)(i);t(a,`main`,n);
